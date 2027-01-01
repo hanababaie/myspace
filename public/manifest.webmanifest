@@ -1,0 +1,14 @@
+{
+  "name": "My Space — study garden",
+  "short_name": "My Space",
+  "description": "A calm place to plan your study week, grow habits and keep your focus.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F3F7F2",
+  "theme_color": "#1F6F4A",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
